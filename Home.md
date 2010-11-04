@@ -1,6 +1,5 @@
 
-Bash Shortcut Keys
-------------------
+# Bash Shortcut Keys
 
   * Ctrl + A: Go to the beginning of the line you are currently typing on
   * Ctrl + E: Go to the end of the line you are currently typing on
@@ -21,7 +20,6 @@ Bash Shortcut Keys
   * Tab: Auto-complete files and folder names
 
 
-Vim Tips
---------
+# Vim Tips
 
 * [Vimdiff](http://dailyvim.tumblr.com/post/1115482104/vimdiff)
