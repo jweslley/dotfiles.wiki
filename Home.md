@@ -1,25 +1,49 @@
+# dotfiles
 
-# Bash Shortcut Keys
+  * [[bash]]
+  * [[vim]]
 
-  * Ctrl + A: Go to the beginning of the line you are currently typing on
-  * Ctrl + E: Go to the end of the line you are currently typing on
-  * Ctrl + L: Clears the Screen, similar to the clear command
-  * Ctrl + U: Clears the line before the cursor position. If you are at the endd of the line, clears the entire line.
-  * Ctrl + H: Same as backspace
-  * Ctrl + R: Let’s you search through previously used commands
-  * Ctrl + C: Kill whatever you are running
-  * Ctrl + D: Exit the current shell
-  * Ctrl + P: Display the previous command, press enter to execute it
-  * Ctrl + Z: Puts whatever you are running into a suspended background process. fg restores it.
-  * Ctrl + W: Delete the word before the cursor
-  * Ctrl + K: Clear the line after the cursor
-  * Ctrl + T: Swap the last two characters before the cursor
-  * Esc + T: Swap the last two words before the cursor
-  * Alt + F: Move cursor forward one word on the current line
-  * Alt + B: Move cursor backward one word on the current line
-  * Tab: Auto-complete files and folder names
+# Installing
 
+    git clone git://github.com/jweslley/dotfiles.git ~/.dotfiles
 
-# Vim Tips
+Then `cd` into the repo and run the following command to fetch the submodules:
 
-* [Vimdiff](http://dailyvim.tumblr.com/post/1115482104/vimdiff)
+    git submodule update --init
+
+# Configuring
+
+## Configuring vim
+
+At first usage of vim, type `:` while in command mode and execute:
+
+    call pathogen#helptags()
+
+This will make the plugins documentations available upon `:help`
+
+### Dependencies
+
+  * Ruby (for the Command-T plugin)
+  * [Exuberant Ctags](http://ctags.sourceforge.net/)
+  * Ncurses-term
+
+In Debian systems, you will have to do:
+
+    apt-get install exuberant-ctags ncurses-term
+
+### Extra configuration
+
+#### Command-T
+
+To build the native extension from Command-T plugin, so you will have to do this:
+
+    cd ~/.vim/bundle/Command-T/ruby/command-t
+    ruby extconf.rb
+    make
+
+#### Markdown-preview
+
+### Credits
+
+  * Vimrc file inspiration from [Vincent Driessen](http://nvie.com/posts/how-i-boosted-my-vim/).
+  * Some hacks from [Steve Losh](http://stevelosh.com/blog/2010/09/coming-home-to-vim/) and [Vimcasts](http://vimcasts.org).

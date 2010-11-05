@@ -1,9 +1,8 @@
-Manual Install
---------------
+# Manual Install
 
-* skype
-* xmind
-* eclipse
-* sbt
-* scala
-* maven 
+  * skype
+  * xmind
+  * eclipse
+  * sbt
+  * scala
+  * maven 
