@@ -68,3 +68,34 @@ Deleting surroundings:
     <div>fo|o</div>   dst        foo
 
 Note: `|` is the position of cursor in these examples.
+
+# Vim mark quick reference
+[http://www.linux.com/archive/feature/54159]
+
+mx tells Vim to add a mark called x.
+
+`x tells Vim to return to the line and column for mark x.
+
+'x tells Vim to return to the beginning of the line where mark x is set.
+
+`. moves the cursor to the line and column where the last edit was made.
+
+'. moves the cursor to the line where the last edit was made.
+
+'" moves the cursor to the last position of the cursor when you exited the previous session.
+
+:marks shows all marks set.
+
+:marks x shows the mark named x.
+
+:jumps shows the jumplist.
+
+Ctrl-o moves the cursor to the last jump.
+
+Ctrl-i moves the cursor to the previous jump.
+
+H moves the cursor to the top of the screen or viewport.
+
+M moves the cursor to the middle of the screen or viewport.
+
+L moves the cursor to the bottom of the screen or viewport.
