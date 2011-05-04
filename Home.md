@@ -10,7 +10,8 @@
 Then `cd` into the repo and run the following command to fetch the submodules:
 
     git submodule update --init
-    git submodule foreach git checkout master
+    git submodule foreach "git checkout master | git checkout gh-pages"
+    git submodule foreach git pull
 
 # Configuring
 
