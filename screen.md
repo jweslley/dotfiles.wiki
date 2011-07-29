@@ -36,6 +36,10 @@ or
 
     Ctrl+A n
 
+## Destroy current window
+
+    Ctrl+A k
+
 ## Lists the currents screen sessions
 
     screen -list
