@@ -1,45 +1,19 @@
 # Screen
 
-## Starts a new screen
+  * `screen -a` or `screen -a -S session_name` -- Starts a new screen
+  * `Ctrl+A+D` -- Detaching the screen
+  * `screen -r session_name` -- Reattaching a screen session
+  * `screen -list` -- Lists the currents screen sessions
 
-    screen -a
+## Shortcuts
 
-or
+Every screen shortcut is preceded by `Ctrl+a`
 
-    screen -a -S session_name
+  * `c` -- Creates a new window
+  * `K` -- Kills a window session
+  * `A` -- Changes window session name
+  * `0` through `9` -- Switches between windows
+  * `Ctrl+n` -- Switches to the next available window
+  * `Ctrl+p` -- Switches to the previous available window
+  * `Ctrl+a` -- Switches back to the last window you were on
 
-## Detaching the screen
-
-    Press Ctrl+A+D
-
-## Reattaching a screen session
-
-    screen -r pid
-
-or
-
-    screen -r session_name
-
-## To create a new window inside of a running screen session
-
-    Ctrl+A C
-
-## To switch from one screen window to another
-
-    Ctrl+A Ctrl+A
-
-## Switch to the previous window
-
-    Ctrl+A p
-
-## Switch to the next window
-
-    Ctrl+A n
-
-## Destroy current window
-
-    Ctrl+A k
-
-## Lists the currents screen sessions
-
-    screen -list
