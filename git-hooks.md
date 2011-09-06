@@ -40,4 +40,4 @@ These hooks are run on the receiving side of a push:
 
 References:
 
-  * [http://css.dzone.com/articles/all-git-hooks-you-need][]
+  * http://css.dzone.com/articles/all-git-hooks-you-need
