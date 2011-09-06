@@ -38,6 +38,6 @@ These hooks are run on the receiving side of a push:
   * **post-update** is a notification activated after all references have been updated; the default hook updates some metadata to let the repository be published via HTTP.
 
 
-References:
+### References:
 
   * http://css.dzone.com/articles/all-git-hooks-you-need
