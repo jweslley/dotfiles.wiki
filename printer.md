@@ -38,3 +38,7 @@
     cancel job-id
     lprm job-id
 
+
+### Reference:
+
+* [Command-Line Printing and Options](http://www.cups.org/documentation.php/options.html)
