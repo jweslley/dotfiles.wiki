@@ -38,9 +38,10 @@ Alt-r Undo all changes to the line.
 Alt-Ctrl-e Expand changesommand line.
 Ctrl-r Incremental reverse search of history.
 Alt-p Non-Altincremental reverse search of history.
-!! Execute last command in historyory
+!! Execute last command in history
 !abc Execute last command in history beginning with abc
 !abc:p Print last command in history beginning with abc
+!?foo will repeat the most recent command that contained the string 'foo'
 !n Execute nth command commandin history
 !$ Last argument of last command
 !^ First argument of Last command
