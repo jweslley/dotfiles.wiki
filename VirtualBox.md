@@ -14,4 +14,3 @@ To remove this forwarding rule again, use the following command:
 ### References:
 
 [ch06]: http://www.virtualbox.org/manual/ch06.html "Virtual networking"
-
