@@ -1,4 +1,5 @@
 [Source](http://docs.google.com/View?id=dvvc8ms_29rvt2x3sr)
+http://www.howtogeek.com/115051/become-a-vi-master-by-learning-these-30-key-bindings/
 
 Insert Mode
 
