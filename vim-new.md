@@ -161,3 +161,5 @@ Reminders That There's Probably A Better Way To Do Something
     * You're using the arrow keys
     * You're hitting delete a lot
     * You're repeating yourself
+
+    http://robots.thoughtbot.com/post/27041742805/vim-you-complete-me
