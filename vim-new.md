@@ -163,3 +163,5 @@ Reminders That There's Probably A Better Way To Do Something
     * You're repeating yourself
 
     http://robots.thoughtbot.com/post/27041742805/vim-you-complete-me
+    http://ku1ik.com/2012/06/07/extract-variable-in-vim.html
+https://sites.google.com/site/visionofarun/vim
