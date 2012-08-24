@@ -46,3 +46,6 @@ Alt-p Non-Altincremental reverse search of history.
 !$ Last argument of last command
 !^ First argument of Last command
 ^abc^xyz Replace first occurance of abc with xyz in last commandand and execute it 
+
+
+http://blog.sanctum.geek.nz/bash-history-expansion/
