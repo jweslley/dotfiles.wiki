@@ -4,7 +4,7 @@
 
   * creates a new tmux session named `session_name`
 
-      tmux new -s session_name
+          tmux new -s session_name
 
   * attaches to an existing tmux session named `session_name`
 
