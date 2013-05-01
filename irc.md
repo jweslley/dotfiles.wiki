@@ -31,3 +31,8 @@ Por exemplo:
 
    /msg NickServ REGISTER senhasecreta acme@example.com
 
+
+## irc + irssi
+
+  * http://ubuntuforums.org/showthread.php?t=1010780
+
