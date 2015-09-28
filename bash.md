@@ -1,4 +1,3 @@
-
 # Bash Shortcut Keys
 
   * Ctrl + A: Go to the beginning of the line you are currently typing on
@@ -18,34 +17,35 @@
   * Alt + F: Move cursor forward one word on the current line
   * Alt + B: Move cursor backward one word on the current line
   * Tab: Auto-complete files and folder names
-
-Ctrl-a Move to the start startof the line.
-Ctrl-e Move to the end of the line.
-Ctrl-b Move back one character.
-Alt-b Move back one word.
-Ctrl-f Move forward one characterser.
-Alt-f Move forward one word.
-Ctrl-] x Where x is any character, moves the cursor forward to the next occurance of x.
-Alt-Ctrl-] x Where x is any character, moves the cursor backwards to the previous occurance of x.
-Ctrl-u Delete from the cursor to the beginning of the line.
-Ctrlrl-k Delete from the cursor to the end of the line.
-Ctrl-w Delete from the cursor to the start of the word.
-Esc-Del Delete previous word (movesay not work, instead try Esc followed by Backspace)
-Ctrl-y Pastes text from the clipboard.
-Ctrl-l Clear the screen leaving the current line lineat the top of the screen.
-Ctrl-x Ctrl-u Undo the last changes. Ctrl-_ Ctrldoes the same
-Alt-r Undo all changes to the line.
-Alt-Ctrl-e Expand changesommand line.
-Ctrl-r Incremental reverse search of history.
-Alt-p Non-Altincremental reverse search of history.
-!! Execute last command in history
-!abc Execute last command in history beginning with abc
-!abc:p Print last command in history beginning with abc
-!?foo will repeat the most recent command that contained the string 'foo'
-!n Execute nth command commandin history
-!$ Last argument of last command
-!^ First argument of Last command
-^abc^xyz Replace first occurance of abc with xyz in last commandand and execute it 
+  * Ctrl + b: Move back one character.
+  * Alt-b: Move back one word.
+  * Ctrl-f: Move forward one characterser.
+  * Alt-f: Move forward one word.
+  * Ctrl-] x: Where x is any character, moves the cursor forward to the next occurance of x.
+  * Alt-Ctrl-] x: Where x is any character, moves the cursor backwards to the previous occurance of x.
+  * Ctrl-u: Delete from the cursor to the beginning of the line.
+  * Ctrl-k: Delete from the cursor to the end of the line.
+  * Ctrl-w: Delete from the cursor to the start of the word.
+  * Esc-Del: Delete previous word (movesay not work, instead try Esc followed by Backspace)
+  * Ctrl-y: Pastes text from the clipboard.
+  * Alt-r: Undo all changes to the line.
+  * Alt-Ctrl-e: Expand change command line.
+  * Ctrl-r: Incremental reverse search of history.
+  * Alt-p Non-Altincremental reverse search of history.
 
 
-http://blog.sanctum.geek.nz/bash-history-expansion/
+## History
+
+`!!` Execute last command in history
+`!abc` Execute last command in history beginning with abc
+`!abc:p` Print last command in history beginning with abc
+`!?foo` will repeat the most recent command that contained the string 'foo'
+`!n` Execute nth command commandin history
+`!$` Last argument of last command
+`!$` First argument of Last command
+`^abc^xyz` Replace first occurance of abc with xyz in last commandand and execute it 
+
+
+### References:
+
+  * http://blog.sanctum.geek.nz/bash-history-expansion/
